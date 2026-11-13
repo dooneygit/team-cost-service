@@ -1,0 +1,35 @@
+{
+  "teams": [
+    { "id": "team-1", "name": "Platform" },
+    { "id": "team-2", "name": "Payments" },
+    { "id": "team-3", "name": "Compliance" }
+  ],
+  "employees": [
+    { "id": "e-001", "name": "Avery Nguyen",    "team_id": "team-1", "country": "CA", "annual_salary": "128000.00", "currency": "CAD" },
+    { "id": "e-002", "name": "Bruno Carvalho",  "team_id": "team-1", "country": "BR", "annual_salary": "312000.00", "currency": "BRL" },
+    { "id": "e-003", "name": "Clara Hoffmann",  "team_id": "team-1", "country": "DE", "annual_salary": "96000.00",  "currency": "EUR" },
+    { "id": "e-004", "name": "Diego Alves",     "team_id": "team-1", "country": "BR", "annual_salary": "188500.00", "currency": "BRL" },
+    { "id": "e-005", "name": "Elena Fischer",   "team_id": "team-1", "country": "DE", "annual_salary": "74250.50",  "currency": "EUR" },
+    { "id": "e-006", "name": "Frank Mbeki",     "team_id": "team-1", "country": "CA", "annual_salary": "91000.00",  "currency": "CAD" },
+    { "id": "e-007", "name": "Grace Lemieux",   "team_id": "team-1", "country": "CA", "annual_salary": "154750.00", "currency": "CAD" },
+    { "id": "e-008", "name": "Hugo Steiner",    "team_id": "team-1", "country": "DE", "annual_salary": "118000.00", "currency": "EUR" },
+    { "id": "e-009", "name": "Ines Rocha",      "team_id": "team-1", "country": "BR", "annual_salary": "240000.00", "currency": "BRL" },
+    { "id": "e-010", "name": "Jonas Weber",     "team_id": "team-2", "country": "DE", "annual_salary": "102500.00", "currency": "EUR" },
+    { "id": "e-011", "name": "Kaya Tremblay",   "team_id": "team-2", "country": "CA", "annual_salary": "87300.00",  "currency": "CAD" },
+    { "id": "e-012", "name": "Lucas Pereira",   "team_id": "team-2", "country": "BR", "annual_salary": "151200.00", "currency": "BRL" },
+    { "id": "e-013", "name": "Maya Schulz",     "team_id": "team-2", "country": "DE", "annual_salary": "133900.00", "currency": "EUR" },
+    { "id": "e-014", "name": "Noah Bergeron",   "team_id": "team-2", "country": "CA", "annual_salary": "112400.00", "currency": "CAD" },
+    { "id": "e-015", "name": "Olivia Souza",    "team_id": "team-2", "country": "BR", "annual_salary": "279000.00", "currency": "BRL" },
+    { "id": "e-016", "name": "Pavel Richter",   "team_id": "team-2", "country": "DE", "annual_salary": "68905.55",  "currency": "EUR" },
+    { "id": "e-017", "name": "Quinn Gagnon",    "team_id": "team-2", "country": "CA", "annual_salary": "141000.00", "currency": "CAD" },
+    { "id": "e-018", "name": "Rafael Lima",     "team_id": "team-3", "country": "BR", "annual_salary": "203400.00", "currency": "BRL" },
+    { "id": "e-019", "name": "Sophie Baumann",  "team_id": "team-3", "country": "DE", "annual_salary": "88750.25",  "currency": "EUR" },
+    { "id": "e-020", "name": "Tariq Haddad",    "team_id": "team-3", "country": "CA", "annual_salary": "99500.00",  "currency": "CAD" },
+    { "id": "e-021", "name": "Ursula Brandt",   "team_id": "team-3", "country": "DE", "annual_salary": "126300.00", "currency": "EUR" },
+    { "id": "e-022", "name": "Vitor Andrade",   "team_id": "team-3", "country": "BR", "annual_salary": "167800.00", "currency": "BRL" },
+    { "id": "e-023", "name": "Wren Lapointe",   "team_id": "team-3", "country": "CA", "annual_salary": "78200.00",  "currency": "CAD" },
+    { "id": "e-024", "name": "Xenia Vogel",     "team_id": "team-3", "country": "DE", "annual_salary": "145600.00", "currency": "EUR" },
+    { "id": "e-025", "name": "Yusuf Okafor",    "team_id": "team-3", "country": "CA", "annual_salary": "104900.00", "currency": "CAD" },
+    { "id": "e-026", "name": "Zara Tanaka",     "team_id": null,     "country": "JP", "annual_salary": "9800000.00", "currency": "JPY" }
+  ]
+}

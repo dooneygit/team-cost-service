@@ -1,0 +1,26 @@
+{
+  "CA": {
+    "country": "CA",
+    "currency": "CAD",
+    "employer_contribution_pct": "0.1425",
+    "contribution_cap": "20000.00",
+    "flat_benefits": "1800.00",
+    "platform_fee": "600.00"
+  },
+  "BR": {
+    "country": "BR",
+    "currency": "BRL",
+    "employer_contribution_pct": "0.2680",
+    "contribution_cap": "48000.00",
+    "flat_benefits": "3200.00",
+    "platform_fee": "2400.00"
+  },
+  "DE": {
+    "country": "DE",
+    "currency": "EUR",
+    "employer_contribution_pct": "0.1980",
+    "contribution_cap": "14500.00",
+    "flat_benefits": "2400.00",
+    "platform_fee": "700.00"
+  }
+}
