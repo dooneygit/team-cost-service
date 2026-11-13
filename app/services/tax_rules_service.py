@@ -12,6 +12,14 @@ from app.services.common import remote_call
 _RULES_PATH = Path(__file__).resolve().parents[1] / "data" / "country_rules.json"
 
 
+class UnsupportedCountryError(Exception):
+    """Raised when no statutory rules are published for a country."""
+
+    def __init__(self, country: str) -> None:
+        self.country = country.upper()
+        super().__init__(f"No employer-cost rules published for country '{self.country}'")
+
+
 @dataclass(frozen=True)
 class CountryRules:
     country: str
@@ -43,6 +51,13 @@ SUPPORTED_COUNTRIES = tuple(sorted(_RULES))
 
 
 async def get_rules(country: str) -> CountryRules:
-    """Fetch the employer-cost rules that apply in `country`."""
-    await remote_call("tax_rules_service", f"get_rules({country})")
-    return _RULES[country.upper()]
+    """Fetch the employer-cost rules that apply in `country`.
+
+    Raises:
+        UnsupportedCountryError: if we publish no rules for `country`.
+    """
+    code = country.upper()
+    if code not in _RULES:
+        raise UnsupportedCountryError(code)
+    await remote_call("tax_rules_service", f"get_rules({code})")
+    return _RULES[code]
