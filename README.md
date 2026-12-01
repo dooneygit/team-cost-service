@@ -1,9 +1,9 @@
 # Team Cost Service
 
-Internal Pebl service that answers one question: **what does an employee, or a
+Internal service that answers one question: **what does an employee, or a
 whole team, actually cost us per year?** Gross salary is the easy part — on top
 of it sit statutory employer contributions (capped per country), flat benefits,
-and the Pebl platform fee. The rules differ per country, so the service calls
+and the platform fee. The rules differ per country, so the service calls
 out to the compliance and treasury systems for them.
 
 A small TypeScript dashboard consumes the API and prints a per-team table.
@@ -99,41 +99,3 @@ Latency check (needs the API running):
 ```bash
 python scripts/measure_latency.py --n 10 --team team-1
 ```
-
-## Downstream behaviour
-
-`tax_rules_service` and `fx_service` are in-process mocks of real external
-systems. Every call sleeps 150–250ms and fails with probability `FLAKY_RATE`.
-Both are seeded, so a run is reproducible:
-
-| Variable | Default | Meaning |
-| --- | --- | --- |
-| `FLAKY_RATE` | `0.10` | probability that a downstream call raises `DownstreamError` |
-| `SEED` | `1337` | seed for latency and failure draws |
-
-```bash
-# reliable downstreams
-FLAKY_RATE=0 uvicorn app.main:app
-
-# PowerShell
-$env:FLAKY_RATE="0"; uvicorn app.main:app
-```
-
-> Set `FLAKY_RATE` / `SEED` on the **uvicorn process**, not on the test or script
-> process — the mocks read them inside the server.
-
-The tracing middleware prints one line per request and one per downstream call:
-
-```
-23:14:02 INFO  downstream downstream service=tax_rules_service op=get_rules(CA) elapsed_ms=183.1 status=ok
-23:14:07 INFO  trace      request trace_id=9f1c2a7b GET /teams/team-1/costs status=200 elapsed_ms=5412.7
-```
-
-## Working the exercise
-
-Read `tasks/phase1.md`, `tasks/phase2.md`, `tasks/phase3.md` **one at a time**,
-in order — each is a ticket as it would land in your queue. `tasks/stretch.md`
-is there if you finish early.
-
-`INTERVIEWER_NOTES.md` is the interviewer's copy. Don't open it until you're
-done.
